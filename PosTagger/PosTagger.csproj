@@ -3,13 +3,16 @@
     <PropertyGroup>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <PackageId>NlpToolkit-PosTagger</PackageId>
-        <PackageVersion>1.0.4</PackageVersion>
-        <TargetFramework>net8.0</TargetFramework>
+        <PackageVersion>1.0.5</PackageVersion>
+        <TargetFramework>net11.0</TargetFramework>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
     </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="NlpToolkit-Corpus" Version="1.0.17" />
-      <PackageReference Include="NlpToolkit-Hmm" Version="1.0.4" />
+      <None Include="..\README.md" Pack="true" PackagePath="\" />
+      <PackageReference Include="NlpToolkit-Corpus" Version="1.0.18" />
+      <PackageReference Include="NlpToolkit-Hmm" Version="1.0.5" />
     </ItemGroup>
 
 </Project>
